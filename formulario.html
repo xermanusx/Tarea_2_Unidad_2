@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de Contacto</title>
+    <style>
+      body {
+        background-color: antiquewhite;
+      }
+      label {
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+      }
+      h1 {
+        font-family: Arial, sans-serif;
+        font-size: 25px;
+        color: brown;
+      }
+      p {
+        margin-top: 26px;
+      }
+      input[type="radio"] {
+        margin-top: 15px;
+        margin-bottom: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <!--H1 dcon el titulo-->
+    <h1>Formulario de información</h1>
+    <!--Comienzo del form y fieldset-->
+    <form action="formulario.php" method="post">
+      <fieldset>
+        <legend>Sus Datos</legend>
+        <!--Recuadro de nombre y apellidos-->
+        <p>
+          <label for="nombre">Nombre y apellidos:</label>
+          <input type="text" name="nombre" id="nombre" maxlength="50" />
+        </p>
+        <!--Recuadro contraseña-->
+        <p>
+          <label for="contraseña">Contraseña</label>
+          <input
+            type="password"
+            name="contraseña"
+            id="contraseña"
+            maxlength="8"
+          />
+        </p>
+        <!--Nombre de usuario-->
+        <p>
+          <label for="usuario">Usuario:</label>
+          <input
+            type="text"
+            placeholder="anónimo"
+            name="usuario"
+            id="usuario"
+            value="anónimo"
+            disabled
+          />
+        </p>
+        <!--Radio de elegir el nivel-->
+        <p>
+          Nivel: <br />
+          <input
+            type="radio"
+            name="nivel"
+            id="profesional"
+            value="Profesional"
+          />
+          <label for="profesional">Profesional</label><br />
+          <input
+            type="radio"
+            checked
+            name="nivel"
+            id="avanzado"
+            value="Avanzado"
+          />
+          <label for="avanzado">Avanzado</label><br />
+          <input
+            type="radio"
+            name="nivel"
+            id="principiante"
+            value="Principiante"
+          />
+          <label for="principiante">Principiante</label><br />
+        </p>
+      </fieldset>
+      <!--Elegir la nacionalidad-->
+      <p>
+        <label for="nac">Nacionalidad:</label>
+        <select name="nacionalidad" id="nac">
+          <option value="español" selected>España</option>
+          <option value="portugal">Portugal</option>
+          <option value="francia">Francia</option>
+          <option value="alemania">Alemania</option>
+          <option value="inglaterra">Inglaterra</option>
+          <option value="china">China</option>
+          <option value="india">India</option>
+        </select>
+      </p>
+      <!--Textarea para escribir descripción-->
+      <p>
+        <label for="des">Descripción:</label>
+        <textarea
+          name="descripcion"
+          id="des"
+          cols="30"
+          rows="5"
+        ></textarea>
+      </p>
+      <!--Checkbox deseo recibir información-->
+      <p>
+        <input type="checkbox" checked name="deseo" id="deseo" />
+        <label for="deseo"
+          >Deseo recibir información sobre novedades y ofertas:</label
+        >
+      </p>
+      <!--Declaro haber leído y aceptado las condiciones generales-->
+      <p>
+        <input type="checkbox" name="declaro" id="declaro" />
+        <label for="declaro"
+          >Declaro haber leído y aceptar las condiciones generales del programa
+          y la normativa sobre protección de datos:</label
+        >
+      </p>
+      <!--Botón adjuntar foto-->
+      <p>
+        <label for="foto">Adjuntar foto</label>
+        <input type="file" name="foto" id="foto" />
+      </p>
+      <!--Botones de enviar y borrar datos-->
+      <p>
+        <input type="submit" value="Enviar" />
+        <input type="reset" value="Borrar Datos" />
+      </p>
+    </form>
+  </body>
+</html>

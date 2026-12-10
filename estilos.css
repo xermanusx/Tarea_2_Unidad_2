@@ -1,0 +1,44 @@
+
+        body{
+            background-image: url("bricolaje.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+      h1 {
+        font-family: "Pacifico" cursive;
+        font-size: 50px;
+        color: #d2691e;
+        text-align: center;
+      }
+        h2 {
+            font-family: "Caveat" cursive;
+            font-size: 30px;
+            color: #00008B ;
+        }
+        h3{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 25px;
+            color: #008B8B;
+        }
+       
+        p, li{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        a:visited {
+
+            color: grey;
+        }
+        a:hover {
+            font-weight: bold;
+            color: red;
+        }
+        a:active {
+            color: green;
+        }
+        table{
+            width: 33%;
+            margin: auto;
+            border-collapse: collapse;
+            border-color: brown;
+            background-color: antiquewhite;
+        }
